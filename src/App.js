@@ -1,23 +1,13 @@
-import logo from './logo.svg';
-import './App.css';
-
+import FormInput from "./components/forms/page";
+import CompleteFormExample from "./components/useFormElement/page";
+import ZodValidation from "./components/validationWithZod/page";
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      {/* <FormInput />  */}
+      {/* < CompleteFormExample/> */}
+      <ZodValidation />
+    
     </div>
   );
 }
